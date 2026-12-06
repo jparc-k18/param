@@ -185,6 +185,7 @@
       <xs:element name="Easiroc"         type="DAQNodeType"/>
       <xs:element name="VmeEasiroc"      type="DAQNodeType"/>
       <xs:element name="DAQNode"         type="DAQNodeType"/>
+      <xs:element name="Mira"            type="DAQNodeType"/>
       <xs:group   ref="feGroup"/>
     </xs:choice>
   </xs:group>
@@ -195,6 +196,7 @@
   <xs:group name="unpackerLoopGroup">
     <xs:choice>
       <xs:element name="DAQNode"            type="DAQNodeType"/>
+      <xs:element name="Mira"               type="DAQNodeType"/>
       <xs:element name="Copper"             type="CopperType"/>
       <xs:element name="CopperLite"         type="CopperType"/>
       <xs:element name="Easiroc"            type="DAQNodeType"/>

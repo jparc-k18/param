@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<channel_map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:noNamespaceSchemaLocation="schema/channel_map.xsd">
+
+  <!--________________________________________________________________-->
+  <DAQNode node_id="1" name="k18eb">
+
+  <!-- mira -->  
+    <Mira node_id="0x7D0" name="mira">
+      <for var="ch" from="0" to="0"><for var="data" from="0" to="0">
+        <FE ch="ch" data="data"><D Device="MIRA" plane="0" segment="ch" data="data"/></FE>
+      </for></for>
+      <for var="ch" from="1" to="11">
+	<FE ch="ch"><D Device="null"/></FE>
+      </for>
+    </Mira>
+  </DAQNode>
+</channel_map>

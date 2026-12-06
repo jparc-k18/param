@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<digit_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="schema/digit.xsd">
+
+  <device id="0xff" name="null"/>
+
+  <device id="31" name="MIRA">
+    <for var="seg" from="0" to="11">
+      <segment id="seg">
+        <data id="0" name="wave"/>
+        <data id="1" name="trapeadc"/>
+        <data id="2" name="event"/>
+        <data id="3" name="spill"/>
+        <data id="4" name="sinc"/>
+        <data id="5" name="lock"/>
+      </segment></for>
+  </device>
+</digit_data>
